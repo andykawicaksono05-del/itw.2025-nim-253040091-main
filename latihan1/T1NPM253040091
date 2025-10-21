@@ -1,0 +1,46 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CURICULUM VITAE</title>
+<body>
+    <H1 ALING="CENTER">CURICULUM VITAE</H1>
+    <HR></HR>
+    <img src="glonk.jfif ALING=RING" alt="glonk"
+    <h3><b><u>Data Pribadi</u></b></h3>
+    <p>nama : Andyka Wicaksono</p>
+    <p>nomor telpon : 087852943829</p>
+    <p>Email : andykawicaksono05@gmail.com</p>
+    <P>Alamat : TAMAN BUNGA CILAME H3 NO.4 RT10 RW23 DESA CILAME KEC NGAMPRAH KAB BANDUNG BARAT</P>
+    <br>
+    <h3><u><b>Deskripsi</b></u></h3>
+    <p>Saya Adalah Mahasiswa aktif universitas pasundan</p>
+    <br>
+    <h3><u><b>pendidikan</b></u></h3>
+    <ul>
+        <li>SDN Karyalaksana</li>
+        <li>MTS AL KARIMAH</li>
+        <li>SMA PASUNDAN 1 CIMAHI</li>
+        <li>Universitas Pasundan</li>
+    </ul>
+    <h3><u><b>keahlian</b></u></h3>
+    <ul>
+        <li>Bela DIri</li>
+    </ul>
+    <h3><u><b>bahasa</b></u></h3>
+    <ul>
+        <li>Bahasa Indonesia (Aktif)</li>
+        <li>Bahasa Sunda (aktif)</li>
+        <li>Bahasa Inggris (pasif)</li>
+        <li>Bahasa Rusia (pasif)</li>
+    </ul>
+<h3><b><u>hobi</u></b></h3>
+<ul>
+    <li>Lari</li>
+    <li>Berenang</li>
+    <li>Bela Diri</li>
+    <li>main Game</li>
+</ul>
+    
+</body>
+</html>

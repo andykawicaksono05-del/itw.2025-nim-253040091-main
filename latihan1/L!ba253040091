@@ -1,0 +1,11 @@
+<HTML>
+    <HEAD>
+        <title>ini judul</title>
+    <head>
+    <body bggcolor="aqua">
+        <!--ini adalah keterangan yang ditulis
+        dengan diapit penada komentar dan
+        tidak ditampilkan oleh web browser-->
+        ini isinya :)
+    </body>
+    </html>
